@@ -47,7 +47,7 @@ Cette application <b>To-Do List</b> permet de gérer facilement des tâches quot
 
 <h3> Ajouter une tâche</h3>
 <p align="center">
-  <img src="./screens/add-task.png" width="700"/>
+  <img src="./screens/add.png" width="700"/>
 </p>
 
 <h3>Tâche terminée</h3>
